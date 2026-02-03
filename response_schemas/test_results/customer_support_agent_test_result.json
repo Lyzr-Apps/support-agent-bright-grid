@@ -1,0 +1,26 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6981b819123261565549465a",
+  "test_message": "How can I reset my password?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-03T08:56:25.795147",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I could not find information on how to reset your password in the current knowledge base. Please contact customer support directly or check the official website for password reset instructions.",
+      "sources": [],
+      "confidence": 0.0,
+      "follow_up_suggestions": [
+        "Contact customer support for password assistance",
+        "Ask about account security procedures"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T15:11:48Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"I'm sorry, but I could not find information on how to reset your password in the current knowledge base. Please contact customer support directly or check the official website for password reset instructions.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"follow_up_suggestions\": [\n      \"Contact customer support for password assistance\",\n      \"Ask about account security procedures\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-19T15:11:48Z\"\n  }\n}"
+}

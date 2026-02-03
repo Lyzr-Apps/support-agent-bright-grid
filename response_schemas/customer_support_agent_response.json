@@ -1,0 +1,59 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6981b819123261565549465a",
+  "agent_purpose": "research",
+  "description": "Answers customer questions using website knowledge base, provides answers with sources and confidence scores",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I could not find information on how to reset your password in the current knowledge base. Please contact customer support directly or check the official website for password reset instructions.",
+      "sources": [],
+      "confidence": 0.0,
+      "follow_up_suggestions": [
+        "Contact customer support for password assistance",
+        "Ask about account security procedures"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T15:11:48Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-03T08:56:25.795740",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I could not find information on how to reset your password in the current knowledge base. Please contact customer support directly or check the official website for password reset instructions.",
+      "sources": [],
+      "confidence": 0.0,
+      "follow_up_suggestions": [
+        "Contact customer support for password assistance",
+        "Ask about account security procedures"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T15:11:48Z"
+    }
+  },
+  "test_passed": true
+}

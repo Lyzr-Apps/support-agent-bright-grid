@@ -1,0 +1,16 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "agent_id": "6981b819123261565549465a",
+      "name": "Customer Support Agent",
+      "type": "Single",
+      "status": "created",
+      "has_knowledge_base": true,
+      "rag_id": "6981b7e9fd1daac38e53cc7f",
+      "rag_name": "websiteknowledgebaseru1x",
+      "response_schema_saved": true
+    }
+  ],
+  "last_updated": "2026-02-03T00:00:00Z"
+}
